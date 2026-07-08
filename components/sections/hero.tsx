@@ -55,7 +55,7 @@ export default function Hero() {
           <h1 className="text-[clamp(3rem,8vw,15rem)] leading-none uppercase md:tracking-widest">
             Your
           </h1>
-          <h1 className="text-[clamp(3rem,8vw,15rem)] leading-none font-heading text-main uppercase md:tracking-widest">
+          <h1 className="text-[clamp(3rem,8vw,15rem)] leading-none font-grotesk text-main uppercase md:tracking-widest">
             Move.
           </h1>
         </div>

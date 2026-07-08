@@ -5,7 +5,6 @@ import { Input } from "../ui/input"
 export default function EmailPromotionsMobile() {
   return (
     <section className="relative w-full py-8 lg:py-12 ">
-      {/* Full-width dotted background */}
       <div
         className="pointer-events-none absolute inset-0"
         style={{
@@ -22,11 +21,11 @@ export default function EmailPromotionsMobile() {
           {/* Character */}
           <div className="flex w-full shrink-0 justify-center lg:w-2/5">
             <Image
-              src="/character-only2.png"
+              src="/characterIMage.png"
               width={600}
               height={600}
               alt="Promo character"
-              className="w-48 object-contain sm:w-64 lg:w-full lg:max-w-[450px] xl:max-w-[550px]"
+              className="w-48 object-contain sm:w-64 lg:w-full lg:max-w-[450px] xl:max-w-[550px] border-4 border-black"
             />
           </div>
 

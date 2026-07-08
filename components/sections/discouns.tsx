@@ -81,21 +81,53 @@ export default function Discounts() {
       )
     }
     return (
-      <div className="flex items-center justify-center gap-2 text-3xl font-black md:gap-4 md:text-5xl">
-        <div className="flex h-16 w-16 flex-col items-center justify-center border-4 border-black bg-white shadow-[4px_4px_0_#000] md:h-24 md:w-24">
-          {String(days).padStart(2, "0")}
+      <div className="xs:gap-2 flex items-center justify-center gap-1.5 sm:gap-3 md:gap-4">
+        <div className="flex flex-col items-center gap-1 sm:gap-2">
+          <div className="xs:h-14 xs:w-14 xs:text-xl flex h-12 w-12 flex-col items-center justify-center border-[3px] border-black bg-white text-lg font-black shadow-[3px_3px_0_#000] sm:h-16 sm:w-16 sm:border-4 sm:text-2xl sm:shadow-[4px_4px_0_#000] md:h-24 md:w-24 md:text-5xl">
+            <p>{String(days).padStart(2, "0")}</p>
+          </div>
+          <p className="xs:text-xs text-[10px] font-bold uppercase sm:text-sm md:text-base">
+            Days
+          </p>
         </div>
-        <span>:</span>
-        <div className="flex h-16 w-16 items-center justify-center border-4 border-black bg-white shadow-[4px_4px_0_#000] md:h-24 md:w-24">
-          {String(hours).padStart(2, "0")}
+
+        <span className="xs:text-xl text-lg font-black sm:text-2xl md:text-5xl">
+          :
+        </span>
+
+        <div className="flex flex-col items-center gap-1 sm:gap-2">
+          <div className="xs:h-14 xs:w-14 xs:text-xl flex h-12 w-12 flex-col items-center justify-center border-[3px] border-black bg-white text-lg font-black shadow-[3px_3px_0_#000] sm:h-16 sm:w-16 sm:border-4 sm:text-2xl sm:shadow-[4px_4px_0_#000] md:h-24 md:w-24 md:text-5xl">
+            <p>{String(hours).padStart(2, "0")}</p>
+          </div>
+          <p className="xs:text-xs text-[10px] font-bold uppercase sm:text-sm md:text-base">
+            Hours
+          </p>
         </div>
-        <span>:</span>
-        <div className="flex h-16 w-16 items-center justify-center border-4 border-black bg-white shadow-[4px_4px_0_#000] md:h-24 md:w-24">
-          {String(minutes).padStart(2, "0")}
+
+        <span className="xs:text-xl text-lg font-black sm:text-2xl md:text-5xl">
+          :
+        </span>
+
+        <div className="flex flex-col items-center gap-1 sm:gap-2">
+          <div className="xs:h-14 xs:w-14 xs:text-xl flex h-12 w-12 flex-col items-center justify-center border-[3px] border-black bg-white text-lg font-black shadow-[3px_3px_0_#000] sm:h-16 sm:w-16 sm:border-4 sm:text-2xl sm:shadow-[4px_4px_0_#000] md:h-24 md:w-24 md:text-5xl">
+            <p>{String(minutes).padStart(2, "0")}</p>
+          </div>
+          <p className="xs:text-xs text-[10px] font-bold uppercase sm:text-sm md:text-base">
+            Minutes
+          </p>
         </div>
-        <span>:</span>
-        <div className="flex h-16 w-16 items-center justify-center border-4 border-black bg-white shadow-[4px_4px_0_#000] md:h-24 md:w-24">
-          {String(seconds).padStart(2, "0")}
+
+        <span className="xs:text-xl text-lg font-black sm:text-2xl md:text-5xl">
+          :
+        </span>
+
+        <div className="flex flex-col items-center gap-1 sm:gap-2">
+          <div className="xs:h-14 xs:w-14 xs:text-xl flex h-12 w-12 flex-col items-center justify-center border-[3px] border-black bg-white text-lg font-black shadow-[3px_3px_0_#000] sm:h-16 sm:w-16 sm:border-4 sm:text-2xl sm:shadow-[4px_4px_0_#000] md:h-24 md:w-24 md:text-5xl">
+            <p>{String(seconds).padStart(2, "0")}</p>
+          </div>
+          <p className="xs:text-xs text-[10px] font-bold uppercase sm:text-sm md:text-base">
+            Seconds
+          </p>
         </div>
       </div>
     )
